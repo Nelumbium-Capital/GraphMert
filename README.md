@@ -61,7 +61,7 @@ encoding = tokenizer.encode("Metformin is used to treat type 2 diabetes.", retur
 
 ## Citation
 
-Based on the GraphMERT paper from Princeton University.
+Based on the GraphMERT paper (https://arxiv.org/abs/2510.09580) from Princeton University.
 
 ## License
 
