@@ -2,12 +2,13 @@
 
 **Graphical Multidirectional Encoder Representations from Transformers**
 
-An 80M parameter encoder-only transformer for extracting reliable domain-specific Knowledge Graphs from unstructured text.
+End-to-end neurosymbolic pipeline for constructing high-quality knowledge graphs from unstructured data.
 
 ## Overview
 
-GraphMERT combines semantic information from a seed Knowledge Graph with syntactic information from text using a novel chain graph encoding. The model is trained with two objectives:
+GraphMERT is an 80M parameter encoder-only transformer for extracting reliable domain-specific Knowledge Graphs from unstructured text. It combines semantic information from a seed Knowledge Graph with syntactic information from text using a novel chain graph encoding.
 
+The model is trained with two objectives:
 - **MLM (Masked Language Modeling)**: Standard language modeling with span masking
 - **MNM (Masked Node Modeling)**: Predict masked tail entities in KG triples
 
